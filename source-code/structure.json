@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-25T01:42:21.476Z",
+  "generatedAt": "2026-12-02T03:51:23.483Z",
   "rootPath": "src",
   "structure": [
     {
@@ -6455,6 +6455,20 @@
           "isLeaf": true
         },
         {
+          "title": "dailyActionLimit.test.ts",
+          "key": "utils/dailyActionLimit.test.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "dailyActionLimit.ts",
+          "key": "utils/dailyActionLimit.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
           "title": "docid.test.ts",
           "key": "utils/docid.test.ts",
           "type": "file",
@@ -6618,6 +6632,20 @@
         {
           "title": "postMakerUtils.ts",
           "key": "utils/postMakerUtils.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "rateLimitMemory.test.ts",
+          "key": "utils/rateLimitMemory.test.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "rateLimitMemory.ts",
+          "key": "utils/rateLimitMemory.ts",
           "type": "file",
           "extension": ".ts",
           "isLeaf": true
