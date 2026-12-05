@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:51:23.483Z",
+  "generatedAt": "2026-12-05T06:15:41.886Z",
   "rootPath": "src",
   "structure": [
     {
@@ -920,6 +920,27 @@
               "key": "assets/font/NotoSans-Regular.ttf",
               "type": "file",
               "extension": ".ttf",
+              "isLeaf": true
+            }
+          ]
+        },
+        {
+          "title": "guide",
+          "key": "assets/guide",
+          "type": "folder",
+          "children": [
+            {
+              "title": "stream-capture-en.webp",
+              "key": "assets/guide/stream-capture-en.webp",
+              "type": "file",
+              "extension": ".webp",
+              "isLeaf": true
+            },
+            {
+              "title": "stream-capture-vi.webp",
+              "key": "assets/guide/stream-capture-vi.webp",
+              "type": "file",
+              "extension": ".webp",
               "isLeaf": true
             }
           ]
@@ -5748,6 +5769,20 @@
             {
               "title": "queue.ts",
               "key": "services/requestQueue/queue.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "targetLink.test.ts",
+              "key": "services/requestQueue/targetLink.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "targetLink.ts",
+              "key": "services/requestQueue/targetLink.ts",
               "type": "file",
               "extension": ".ts",
               "isLeaf": true
