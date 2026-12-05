@@ -21,6 +21,7 @@ route | title | description
 /blocked | Bulk unblock | See your block list, unblock many at once
 /shortcuts | Facebook settings shortcuts | Jump to Facebook settings, security, your data pages
 /hide-profile-sections | Hide profile | Show less information on your profile
+/fb-security-checkup | Account security checkup | Review 2FA, login sessions and login alerts
 /fb-avatar-shield | Avatar shield | Turn on profile picture guard
 /notes | Messenger notes | Manage your notes on Messenger
 /get-access-token | Access token | Get your account access token
@@ -55,6 +56,7 @@ route | title | description
 /apis | APIs | Call Social AIO features from code / other tools
 /bulk-downloader?platform=Instagram | Instagram | Stories, highlights, posts, reels of anyone
 /bulk-downloader?platform=Instagram | Instagram bulk downloader | Stories, highlights, posts, reels of anyone
+/instagram-follows | Instagram followers manager | Who does not follow back, bulk unfollow / remove follower, export Excel
 /bulk-downloader?platform=Threads | Threads | Posts, replies, reposts
 /bulk-downloader?platform=Threads | Threads bulk downloader | Posts, replies, reposts
 /bulk-downloader?platform=Tiktok | TikTok | All videos of a TikTok user

@@ -1,0 +1,1 @@
+import{r as e,a as r}from"./DEdFxTVb.js";import{Picker as t}from"./BdssK4cE.js";import"./DHDynl6g.js";function n(n){const u=e.useRef(null),f=e.useRef(null);return f.current&&f.current.update(n),e.useEffect((()=>(f.current=new t({...n,ref:u}),()=>{f.current=null})),[]),r.createElement("div",{ref:u})}export{n as default};

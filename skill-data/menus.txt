@@ -35,6 +35,8 @@ Clean Facebook
   ---
   /reels | Reels
   /blocked | Blocked
+Instagram Tools
+  /instagram-follows | Followers manager
 FB Tools
   /fb-crawler | Crawl [WIP]
   /search-fb-pages | Search pages [NEW]
@@ -43,6 +45,7 @@ FB Tools
   ---
   /notes | Notes [NEW]
   /fb-avatar-shield | Avatar Shield
+  /fb-security-checkup | Security checkup [NEW]
   /hide-profile-sections | Hide profile
   ---
   /get-access-token | Access token
@@ -51,6 +54,7 @@ Zalo Tools
   /zalo | Manager [NEW]
 Youtube Tools
   /youtube-subs | Subscription [NEW]
+  /youtube-transcript | Transcript & summary [NEW]
 /products | Other products
 ---
 /desktop | AIO Desktop [NEW]

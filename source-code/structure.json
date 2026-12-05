@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:00:13.355Z",
+  "generatedAt": "2026-12-05T19:40:38.447Z",
   "rootPath": "src",
   "structure": [
     {
@@ -50,6 +50,20 @@
             {
               "title": "core.ts",
               "key": "apis/bluesky/core.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "profile.test.ts",
+              "key": "apis/bluesky/profile.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "profile.ts",
+              "key": "apis/bluesky/profile.ts",
               "type": "file",
               "extension": ".ts",
               "isLeaf": true
@@ -582,6 +596,20 @@
             {
               "title": "core.ts",
               "key": "apis/instagram/core.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "followDiff.test.ts",
+              "key": "apis/instagram/followDiff.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "followDiff.ts",
+              "key": "apis/instagram/followDiff.ts",
               "type": "file",
               "extension": ".ts",
               "isLeaf": true
@@ -2281,6 +2309,13 @@
               "isLeaf": true
             },
             {
+              "title": "PageHero.tsx",
+              "key": "components/ui/PageHero.tsx",
+              "type": "file",
+              "extension": ".tsx",
+              "isLeaf": true
+            },
+            {
               "title": "Pill.tsx",
               "key": "components/ui/Pill.tsx",
               "type": "file",
@@ -2432,6 +2467,20 @@
         {
           "title": "ExtensionRequired.tsx",
           "key": "components/ExtensionRequired.tsx",
+          "type": "file",
+          "extension": ".tsx",
+          "isLeaf": true
+        },
+        {
+          "title": "FreeQuotaBadge.test.tsx",
+          "key": "components/FreeQuotaBadge.test.tsx",
+          "type": "file",
+          "extension": ".tsx",
+          "isLeaf": true
+        },
+        {
+          "title": "FreeQuotaBadge.tsx",
+          "key": "components/FreeQuotaBadge.tsx",
           "type": "file",
           "extension": ".tsx",
           "isLeaf": true
@@ -3205,6 +3254,34 @@
           "type": "folder",
           "children": [
             {
+              "title": "bluesky",
+              "key": "screens/BulkDownloader/bluesky",
+              "type": "folder",
+              "children": [
+                {
+                  "title": "BlueskyAbout.tsx",
+                  "key": "screens/BulkDownloader/bluesky/BlueskyAbout.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                },
+                {
+                  "title": "BlueskyFollows.tsx",
+                  "key": "screens/BulkDownloader/bluesky/BlueskyFollows.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                },
+                {
+                  "title": "BlueskyPosts.tsx",
+                  "key": "screens/BulkDownloader/bluesky/BlueskyPosts.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                }
+              ]
+            },
+            {
               "title": "facebook",
               "key": "screens/BulkDownloader/facebook",
               "type": "folder",
@@ -3534,6 +3611,20 @@
                 {
                   "title": "TiktokUserVideos.tsx",
                   "key": "screens/BulkDownloader/tiktok/TiktokUserVideos.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                }
+              ]
+            },
+            {
+              "title": "x",
+              "key": "screens/BulkDownloader/x",
+              "type": "folder",
+              "children": [
+                {
+                  "title": "XMedia.tsx",
+                  "key": "screens/BulkDownloader/x/XMedia.tsx",
                   "type": "file",
                   "extension": ".tsx",
                   "isLeaf": true
@@ -4073,6 +4164,34 @@
               ]
             },
             {
+              "title": "SecurityCheckup",
+              "key": "screens/Facebook/SecurityCheckup",
+              "type": "folder",
+              "children": [
+                {
+                  "title": "evaluate.test.ts",
+                  "key": "screens/Facebook/SecurityCheckup/evaluate.test.ts",
+                  "type": "file",
+                  "extension": ".ts",
+                  "isLeaf": true
+                },
+                {
+                  "title": "evaluate.ts",
+                  "key": "screens/Facebook/SecurityCheckup/evaluate.ts",
+                  "type": "file",
+                  "extension": ".ts",
+                  "isLeaf": true
+                },
+                {
+                  "title": "index.tsx",
+                  "key": "screens/Facebook/SecurityCheckup/index.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                }
+              ]
+            },
+            {
               "title": "Stories",
               "key": "screens/Facebook/Stories",
               "type": "folder",
@@ -4225,6 +4344,27 @@
               "type": "file",
               "extension": ".ts",
               "isLeaf": true
+            }
+          ]
+        },
+        {
+          "title": "Instagram",
+          "key": "screens/Instagram",
+          "type": "folder",
+          "children": [
+            {
+              "title": "Follows",
+              "key": "screens/Instagram/Follows",
+              "type": "folder",
+              "children": [
+                {
+                  "title": "index.tsx",
+                  "key": "screens/Instagram/Follows/index.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                }
+              ]
             }
           ]
         },
@@ -5130,6 +5270,20 @@
               "isLeaf": true
             },
             {
+              "title": "idDates.test.ts",
+              "key": "screens/Osint/idDates.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "idDates.ts",
+              "key": "screens/Osint/idDates.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
               "title": "index.tsx",
               "key": "screens/Osint/index.tsx",
               "type": "file",
@@ -5162,6 +5316,34 @@
               "key": "screens/Osint/Osint.test.tsx",
               "type": "file",
               "extension": ".tsx",
+              "isLeaf": true
+            },
+            {
+              "title": "serviceGuard.test.ts",
+              "key": "screens/Osint/serviceGuard.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "serviceGuard.ts",
+              "key": "screens/Osint/serviceGuard.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "socialLookups.test.ts",
+              "key": "screens/Osint/socialLookups.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "socialLookups.ts",
+              "key": "screens/Osint/socialLookups.ts",
+              "type": "file",
+              "extension": ".ts",
               "isLeaf": true
             },
             {
@@ -5363,6 +5545,20 @@
           ]
         },
         {
+          "title": "TiktokShop",
+          "key": "screens/TiktokShop",
+          "type": "folder",
+          "children": [
+            {
+              "title": "index.tsx",
+              "key": "screens/TiktokShop/index.tsx",
+              "type": "file",
+              "extension": ".tsx",
+              "isLeaf": true
+            }
+          ]
+        },
+        {
           "title": "WebTimer",
           "key": "screens/WebTimer",
           "type": "folder",
@@ -5389,8 +5585,29 @@
           "type": "folder",
           "children": [
             {
+              "title": "transcript.test.ts",
+              "key": "screens/Youtube/transcript.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "transcript.ts",
+              "key": "screens/Youtube/transcript.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
               "title": "YoutubeSubs.tsx",
               "key": "screens/Youtube/YoutubeSubs.tsx",
+              "type": "file",
+              "extension": ".tsx",
+              "isLeaf": true
+            },
+            {
+              "title": "YoutubeTranscript.tsx",
+              "key": "screens/Youtube/YoutubeTranscript.tsx",
               "type": "file",
               "extension": ".tsx",
               "isLeaf": true
@@ -6434,6 +6651,13 @@
           ]
         },
         {
+          "title": "extPostLink.test.ts",
+          "key": "test/extPostLink.test.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
           "title": "obfuscatorAnd.test.ts",
           "key": "test/obfuscatorAnd.test.ts",
           "type": "file",
@@ -6461,6 +6685,55 @@
       "key": "utils",
       "type": "folder",
       "children": [
+        {
+          "title": "tiktokShop",
+          "key": "utils/tiktokShop",
+          "type": "folder",
+          "children": [
+            {
+              "title": "constants.ts",
+              "key": "utils/tiktokShop/constants.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "hash.ts",
+              "key": "utils/tiktokShop/hash.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "parser.ts",
+              "key": "utils/tiktokShop/parser.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "tiktokShop.test.ts",
+              "key": "utils/tiktokShop/tiktokShop.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "types.ts",
+              "key": "utils/tiktokShop/types.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "watchlist.ts",
+              "key": "utils/tiktokShop/watchlist.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            }
+          ]
+        },
         {
           "title": "appUpdate.test.ts",
           "key": "utils/appUpdate.test.ts",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04T03:43:07.206Z",
+  "updatedAt": "2026-12-05T19:40:40.897Z",
   "features": [
     {
       "key": "facebook",
@@ -171,6 +171,14 @@
           "icon": "fa-solid fa-user-secret",
           "link": "/hide-profile-sections",
           "description": "Show less information on your profile"
+        },
+        {
+          "key": "fb-security-checkup",
+          "children": [],
+          "title": "Account security checkup",
+          "icon": "fa-solid fa-user-shield",
+          "link": "/fb-security-checkup",
+          "description": "Review 2FA, login sessions and login alerts"
         },
         {
           "key": "fb-avatar-shield",
@@ -446,6 +454,14 @@
           "icon": "fa-solid fa-arrows-down-to-line",
           "link": "/bulk-downloader?platform=Instagram",
           "description": "Stories, highlights, posts, reels of anyone"
+        },
+        {
+          "key": "insta-follows",
+          "children": [],
+          "title": "Instagram followers manager",
+          "icon": "fa-solid fa-user-group",
+          "link": "/instagram-follows",
+          "description": "Who does not follow back, bulk unfollow / remove follower, export Excel"
         }
       ],
       "title": "Instagram",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-04T04:40:34.154Z",
+  "updatedAt": "2026-12-05T19:40:40.895Z",
   "items": [
     {
       "label": "Search features",
@@ -198,6 +198,17 @@
       ]
     },
     {
+      "label": "Instagram Tools",
+      "icon": "fa-brands fa-instagram",
+      "children": [
+        {
+          "label": "Followers manager",
+          "path": "/instagram-follows",
+          "icon": "fa-solid fa-user-group"
+        }
+      ]
+    },
+    {
       "label": "FB Tools",
       "icon": "fa-brands fa-facebook fa-lg",
       "children": [
@@ -236,6 +247,12 @@
           "label": "Avatar Shield",
           "path": "/fb-avatar-shield",
           "icon": "fa-solid fa-shield-halved"
+        },
+        {
+          "label": "Security checkup",
+          "path": "/fb-security-checkup",
+          "icon": "fa-solid fa-user-shield",
+          "badge": "NEW"
         },
         {
           "label": "Hide profile",
@@ -279,6 +296,26 @@
           "path": "/youtube-subs",
           "icon": "fa-solid fa-bell",
           "badge": "NEW"
+        },
+        {
+          "label": "Transcript & summary",
+          "path": "/youtube-transcript",
+          "icon": "fa-solid fa-closed-captioning",
+          "badge": "NEW"
+        }
+      ]
+    },
+    {
+      "label": "TikTok Shop",
+      "icon": "fa-solid fa-bag-shopping",
+      "hidden": true,
+      "children": [
+        {
+          "label": "Product insight",
+          "path": "/tiktok-shop",
+          "icon": "fa-solid fa-chart-line",
+          "badge": "NEW",
+          "dontNeedExt": true
         }
       ]
     },
