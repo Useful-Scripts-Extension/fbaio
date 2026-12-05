@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T06:15:41.886Z",
+  "generatedAt": "2026-12-05T08:00:13.355Z",
   "rootPath": "src",
   "structure": [
     {
@@ -6667,6 +6667,20 @@
         {
           "title": "postMakerUtils.ts",
           "key": "utils/postMakerUtils.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "pricing.test.ts",
+          "key": "utils/pricing.test.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "pricing.ts",
+          "key": "utils/pricing.ts",
           "type": "file",
           "extension": ".ts",
           "isLeaf": true
