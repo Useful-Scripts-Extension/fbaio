@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-11-27T07:14:34.982Z",
+  "updatedAt": "2026-12-06T04:50:09.398Z",
   "apis": [
+    {
+      "id": "get_post_feedback_id",
+      "platforms": [
+        "facebook"
+      ],
+      "name": {
+        "en": "Get Facebook post feedback ID",
+        "vi": "Lấy feedback ID của bài viết Facebook"
+      },
+      "description": "Get Facebook post feedback ID",
+      "params": [
+        {
+          "name": "postId",
+          "type": "string",
+          "required": true,
+          "description": "The post ID"
+        }
+      ],
+      "response": [
+        {
+          "name": "feedbackId",
+          "type": "string",
+          "description": "The post feedback ID"
+        }
+      ],
+      "tags": [
+        "facebook",
+        "post",
+        "feedback"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_comment_feedback_id",
+      "platforms": [
+        "facebook"
+      ],
+      "name": {
+        "en": "Get Facebook comment feedback ID",
+        "vi": "Lấy feedback ID của bình luận Facebook"
+      },
+      "description": "Get Facebook comment feedback ID",
+      "params": [
+        {
+          "name": "postId",
+          "type": "string",
+          "required": true,
+          "description": "The post ID containing the comment"
+        },
+        {
+          "name": "commentId",
+          "type": "string",
+          "required": true,
+          "description": "The comment ID"
+        },
+        {
+          "name": "known",
+          "type": "string",
+          "required": false,
+          "description": "Known feedback ID (if any)"
+        }
+      ],
+      "response": [
+        {
+          "name": "feedbackId",
+          "type": "string",
+          "description": "The comment feedback ID"
+        }
+      ],
+      "tags": [
+        "facebook",
+        "comment",
+        "feedback"
+      ],
+      "updated": "2025-05-19"
+    },
     {
       "id": "get_fb_page_transparency",
       "platforms": [
@@ -4703,6 +4779,38 @@
       "updated": "2026-03-08"
     },
     {
+      "id": "get_google_slides_info",
+      "platforms": [
+        "ggdrive"
+      ],
+      "name": {
+        "en": "Get Google Slides info",
+        "vi": "Lấy thông tin Google Slides"
+      },
+      "description": "Get Google Slides info",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "description": "The Google Slides URL"
+        }
+      ],
+      "response": [
+        {
+          "name": "info",
+          "type": "object",
+          "description": "The slides PDF info"
+        }
+      ],
+      "tags": [
+        "ggdrive",
+        "slides",
+        "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
       "id": "get_ggdrive_video_info",
       "platforms": [
         "ggdrive"
@@ -4731,6 +4839,171 @@
         "ggdrive",
         "video",
         "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_ig_about_account",
+      "platforms": [
+        "instagram"
+      ],
+      "name": {
+        "en": "Get Instagram \"About this account\"",
+        "vi": "Lấy thông tin \"Giới thiệu tài khoản\" Instagram"
+      },
+      "description": "Get Instagram \"About this account\"",
+      "params": [
+        {
+          "name": "userid",
+          "type": "string",
+          "required": true,
+          "description": "The Instagram user ID"
+        }
+      ],
+      "response": [
+        {
+          "name": "about",
+          "type": "object",
+          "description": "Account about info (joined date, country, ...)"
+        }
+      ],
+      "tags": [
+        "instagram",
+        "user",
+        "about"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_ig_user_info_from_profile_page",
+      "platforms": [
+        "instagram"
+      ],
+      "name": {
+        "en": "Get Instagram user info from profile page",
+        "vi": "Lấy thông tin Instagram từ trang cá nhân"
+      },
+      "description": "Get Instagram user info from profile page",
+      "params": [
+        {
+          "name": "username",
+          "type": "string",
+          "required": true,
+          "description": "The Instagram username"
+        }
+      ],
+      "response": [
+        {
+          "name": "about",
+          "type": "object",
+          "description": "The user info (null if not found)"
+        }
+      ],
+      "tags": [
+        "instagram",
+        "user",
+        "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_ig_user_info_detail_graphql",
+      "platforms": [
+        "instagram"
+      ],
+      "name": {
+        "en": "Get Instagram user detail (GraphQL)",
+        "vi": "Lấy chi tiết người dùng Instagram (GraphQL)"
+      },
+      "description": "Get Instagram user detail (GraphQL)",
+      "params": [
+        {
+          "name": "userid",
+          "type": "string",
+          "required": true,
+          "description": "The Instagram user ID"
+        }
+      ],
+      "response": [
+        {
+          "name": "detail",
+          "type": "object",
+          "description": "The user detail (null if not found)"
+        }
+      ],
+      "tags": [
+        "instagram",
+        "user",
+        "detail"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_my_ig_uid",
+      "platforms": [
+        "instagram"
+      ],
+      "name": {
+        "en": "Get my Instagram user ID",
+        "vi": "Lấy ID Instagram của tài khoản đang đăng nhập"
+      },
+      "description": "Get my Instagram user ID",
+      "params": [],
+      "response": [
+        {
+          "name": "uid",
+          "type": "string",
+          "description": "Instagram user ID (empty if not logged in)"
+        }
+      ],
+      "tags": [
+        "instagram",
+        "user",
+        "id"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_ig_friends_page",
+      "platforms": [
+        "instagram"
+      ],
+      "name": {
+        "en": "Get an Instagram followers / following page",
+        "vi": "Lấy một trang người theo dõi / đang theo dõi Instagram"
+      },
+      "description": "Get an Instagram followers / following page",
+      "params": [
+        {
+          "name": "type",
+          "type": "string",
+          "required": true,
+          "description": "followers or following"
+        },
+        {
+          "name": "uid",
+          "type": "string",
+          "required": true,
+          "description": "The Instagram user ID"
+        },
+        {
+          "name": "maxId",
+          "type": "string",
+          "required": false,
+          "description": "Next page cursor (max_id)"
+        }
+      ],
+      "response": [
+        {
+          "name": "page",
+          "type": "object",
+          "description": "A page of users and the next cursor"
+        }
+      ],
+      "tags": [
+        "instagram",
+        "user",
+        "follows"
       ],
       "updated": "2025-05-19"
     },
@@ -5211,6 +5484,114 @@
       "updated": "2025-05-19"
     },
     {
+      "id": "get_bilibili_user_info",
+      "platforms": [
+        "bilibili"
+      ],
+      "name": {
+        "en": "Get Bilibili user info",
+        "vi": "Lấy thông tin người dùng Bilibili"
+      },
+      "description": "Get Bilibili user info",
+      "params": [
+        {
+          "name": "user",
+          "type": "string",
+          "required": true,
+          "description": "Bilibili user URL or mid"
+        }
+      ],
+      "response": [
+        {
+          "name": "info",
+          "type": "object",
+          "description": "The user profile"
+        }
+      ],
+      "tags": [
+        "bilibili",
+        "user",
+        "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bilibili_user_posts",
+      "platforms": [
+        "bilibili"
+      ],
+      "name": {
+        "en": "Get Bilibili user posts",
+        "vi": "Lấy video của người dùng Bilibili"
+      },
+      "description": "Get Bilibili user posts",
+      "params": [
+        {
+          "name": "mid",
+          "type": "string",
+          "required": true,
+          "description": "The Bilibili user mid"
+        },
+        {
+          "name": "page",
+          "type": "number",
+          "required": false,
+          "description": "Page number (default 1)"
+        },
+        {
+          "name": "ps",
+          "type": "number",
+          "required": false,
+          "description": "Videos per page (default 30)"
+        }
+      ],
+      "response": [
+        {
+          "name": "posts",
+          "type": "object",
+          "description": "The user video list"
+        }
+      ],
+      "tags": [
+        "bilibili",
+        "user",
+        "posts"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bilibili_video_media",
+      "platforms": [
+        "bilibili"
+      ],
+      "name": {
+        "en": "Get Bilibili video media",
+        "vi": "Lấy link tải media video Bilibili"
+      },
+      "description": "Get Bilibili video media",
+      "params": [
+        {
+          "name": "bvid",
+          "type": "string",
+          "required": true,
+          "description": "The video BVID (BV...)"
+        }
+      ],
+      "response": [
+        {
+          "name": "media",
+          "type": "array",
+          "description": "The media list (video/audio) of the video"
+        }
+      ],
+      "tags": [
+        "bilibili",
+        "video",
+        "media"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
       "id": "get_bilibili_video_info",
       "platforms": [
         "bilibili"
@@ -5238,6 +5619,293 @@
       "tags": [
         "bilibili",
         "video"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bluesky_profile",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Bluesky profile",
+        "vi": "Lấy hồ sơ Bluesky"
+      },
+      "description": "Get Bluesky profile",
+      "params": [
+        {
+          "name": "input",
+          "type": "string",
+          "required": true,
+          "description": "Bluesky handle or profile URL"
+        }
+      ],
+      "response": [
+        {
+          "name": "about",
+          "type": "object",
+          "description": "The profile info"
+        }
+      ],
+      "tags": [
+        "bluesky",
+        "user",
+        "about"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bluesky_handle_history",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Bluesky handle history",
+        "vi": "Lấy lịch sử đổi handle Bluesky"
+      },
+      "description": "Get Bluesky handle history",
+      "params": [
+        {
+          "name": "did",
+          "type": "string",
+          "required": true,
+          "description": "The account DID (did:plc:...)"
+        }
+      ],
+      "response": [
+        {
+          "name": "history",
+          "type": "array",
+          "description": "The handle history"
+        }
+      ],
+      "tags": [
+        "bluesky",
+        "user",
+        "history"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bluesky_posts",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Bluesky posts",
+        "vi": "Lấy bài viết của tài khoản Bluesky"
+      },
+      "description": "Get Bluesky posts",
+      "params": [
+        {
+          "name": "did",
+          "type": "string",
+          "required": true,
+          "description": "The account DID"
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": "Cursor for the next page"
+        },
+        {
+          "name": "filter",
+          "type": "string",
+          "required": false,
+          "description": "Filter: posts_no_replies, posts_with_replies, posts_with_media, posts_with_video"
+        }
+      ],
+      "response": [
+        {
+          "name": "posts",
+          "type": "array",
+          "description": "The post list"
+        }
+      ],
+      "tags": [
+        "bluesky",
+        "user",
+        "posts"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bluesky_follows",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Bluesky followers / follows",
+        "vi": "Lấy người theo dõi / đang theo dõi Bluesky"
+      },
+      "description": "Get Bluesky followers / follows",
+      "params": [
+        {
+          "name": "did",
+          "type": "string",
+          "required": true,
+          "description": "The account DID"
+        },
+        {
+          "name": "type",
+          "type": "string",
+          "required": true,
+          "description": "followers or follows"
+        },
+        {
+          "name": "cursor",
+          "type": "string",
+          "required": false,
+          "description": "Cursor for the next page"
+        }
+      ],
+      "response": [
+        {
+          "name": "result",
+          "type": "object",
+          "description": "users and next (next page cursor)"
+        }
+      ],
+      "tags": [
+        "bluesky",
+        "user",
+        "follows"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_rednote_note_detail",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Rednote note detail",
+        "vi": "Lấy chi tiết ghi chú Rednote"
+      },
+      "description": "Get Rednote note detail",
+      "params": [
+        {
+          "name": "noteId",
+          "type": "string",
+          "required": true,
+          "description": "The note ID"
+        },
+        {
+          "name": "xsecToken",
+          "type": "string",
+          "required": true,
+          "description": "The note xsec_token (from the post list)"
+        }
+      ],
+      "response": [
+        {
+          "name": "note",
+          "type": "object",
+          "description": "The note detail"
+        }
+      ],
+      "tags": [
+        "rednote",
+        "post",
+        "detail"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_bluesky_video_info",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Bluesky video info",
+        "vi": "Lấy thông tin video Bluesky"
+      },
+      "description": "Get Bluesky video info",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "description": "Bluesky post URL containing a video"
+        }
+      ],
+      "response": [
+        {
+          "name": "info",
+          "type": "object",
+          "description": "The info of the video"
+        }
+      ],
+      "tags": [
+        "bluesky",
+        "video",
+        "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_reddit_video_info",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get Reddit video info",
+        "vi": "Lấy thông tin video Reddit"
+      },
+      "description": "Get Reddit video info",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "description": "Reddit post URL containing a video"
+        }
+      ],
+      "response": [
+        {
+          "name": "info",
+          "type": "object",
+          "description": "The info of the video"
+        }
+      ],
+      "tags": [
+        "reddit",
+        "video",
+        "info"
+      ],
+      "updated": "2025-05-19"
+    },
+    {
+      "id": "get_x_video_info",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get X (Twitter) video info",
+        "vi": "Lấy thông tin video X (Twitter)"
+      },
+      "description": "Get X (Twitter) video info",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "description": "Tweet URL containing a video"
+        }
+      ],
+      "response": [
+        {
+          "name": "info",
+          "type": "object",
+          "description": "The info of the video"
+        }
+      ],
+      "tags": [
+        "x",
+        "twitter",
+        "video",
+        "info"
       ],
       "updated": "2025-05-19"
     },

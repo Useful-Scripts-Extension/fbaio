@@ -1,8 +1,10 @@
-# Social AIO (FB AIO) API index — 151 APIs — generated 2026-11-27
+# Social AIO (FB AIO) API index — 170 APIs — generated 2026-12-06
 # Format: id — name | params (* required, =default, {allowed|values}) | returns
 # Full details (param descriptions, types): apis.json. Usage guide: guide.md
 
-## facebook (133)
+## facebook (135)
+get_post_feedback_id — Get Facebook post feedback ID (Get Facebook post feedback ID) | params: postId* | returns: feedbackId
+get_comment_feedback_id — Get Facebook comment feedback ID (Get Facebook comment feedback ID) | params: postId*, commentId*, known | returns: feedbackId
 get_fb_page_transparency — Get Facebook page transparency info (Support both page and user) | params: url* | returns: info
 get_fb_page_authenticity — Get Facebook page authenticity info (Support both page and user) | params: url* | returns: info
 get_fb_group_member_info — Get member info of Facebook group (Joined time, signals, recent photos, recent activity, ...) | params: group_url*, user_url* | returns: info
@@ -137,7 +139,12 @@ get_group_video — Get Group Videos (Get videos uploaded in a group) | params: 
 get_page_video — Get Page's Videos (Get page uploaded videos) | params: url*, cursor | returns: result
 fb.e2ee.mergeMessages — Merge E2EE messages | params: messages*, incoming* | returns: merged
 
-## instagram (4)
+## instagram (9)
+get_ig_about_account — Get Instagram "About this account" (Get Instagram "About this account") | params: userid* | returns: about
+get_ig_user_info_from_profile_page — Get Instagram user info from profile page (Get Instagram user info from profile page) | params: username* | returns: about
+get_ig_user_info_detail_graphql — Get Instagram user detail (GraphQL) (Get Instagram user detail (GraphQL)) | params: userid* | returns: detail
+get_my_ig_uid — Get my Instagram user ID (Get my Instagram user ID) | params: (none) | returns: uid
+get_ig_friends_page — Get an Instagram followers / following page (Get an Instagram followers / following page) | params: type*, uid*, maxId | returns: page
 get_ig_user_info — Get Instagram user info (avatar/url/type) | params: url*, raw | returns: info
 get_list_ig_user_stories — Get Instagram user stories | params: url*, raw | returns: stories
 get_list_ig_user_reels — Get Instagram user reels | params: url*, cursor, raw | returns: reels
@@ -157,10 +164,14 @@ extract_douyin_url — Extract Douyin URL from text (Support shared Douyin link 
 get_douyin_video_id — Get Douyin video ID from URL (Support shared Douyin link (often injected video name, user name, ...)) | params: url* | returns: id
 get_douyin_video_info — Get Douyin video info (Support shared Douyin link (often injected video name, user name, ...)) | params: url* | returns: info
 
-## ggdrive (1)
+## ggdrive (2)
+get_google_slides_info — Get Google Slides info (Get Google Slides info) | params: url* | returns: info
 get_ggdrive_video_info — Get Google Drive video info (Support videos dont have download button) | params: url* | returns: info
 
-## bilibili (1)
+## bilibili (4)
+get_bilibili_user_info — Get Bilibili user info (Get Bilibili user info) | params: user* | returns: info
+get_bilibili_user_posts — Get Bilibili user posts (Get Bilibili user posts) | params: mid*, page, ps | returns: posts
+get_bilibili_video_media — Get Bilibili video media (Get Bilibili video media) | params: bvid* | returns: media
 get_bilibili_video_info — Get Bilibili video info (Get Bilibili video info) | params: url* | returns: info
 
 ## multi-platform (3)
@@ -168,5 +179,13 @@ get_best_video_download — Find best quality video download (Find the highest q
 download_video_best_quality — Download best quality video (Find the best version and download it. Split video/audio is merged right in the browser (no re-encoding, low memory)) | params: url, video_info, file_name | returns: type, resolution, file_name, size | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 merge_video_audio — Merge video + audio (Merge a video-only link + an audio link into one file and download it (no re-encoding, no quality loss)) | params: video_url*, audio_url*, file_name="video" | returns: file_name, size, extension | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 
-## general (1)
+## general (9)
+get_bluesky_profile — Get Bluesky profile (Get Bluesky profile) | params: input* | returns: about
+get_bluesky_handle_history — Get Bluesky handle history (Get Bluesky handle history) | params: did* | returns: history
+get_bluesky_posts — Get Bluesky posts (Get Bluesky posts) | params: did*, cursor, filter | returns: posts
+get_bluesky_follows — Get Bluesky followers / follows (Get Bluesky followers / follows) | params: did*, type*, cursor | returns: result
+get_rednote_note_detail — Get Rednote note detail (Get Rednote note detail) | params: noteId*, xsecToken* | returns: note
+get_bluesky_video_info — Get Bluesky video info (Get Bluesky video info) | params: url* | returns: info
+get_reddit_video_info — Get Reddit video info (Get Reddit video info) | params: url* | returns: info
+get_x_video_info — Get X (Twitter) video info (Get X (Twitter) video info) | params: url* | returns: info
 get_ext_version — Get extension version (Version of Social AIO) | params: (none) | returns: version
