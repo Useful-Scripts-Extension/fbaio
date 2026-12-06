@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:50:06.697Z",
+  "generatedAt": "2026-12-06T16:29:07.626Z",
   "rootPath": "src",
   "structure": [
     {
@@ -890,6 +890,27 @@
             {
               "title": "tweet.ts",
               "key": "apis/x/tweet.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            }
+          ]
+        },
+        {
+          "title": "youtube",
+          "key": "apis/youtube",
+          "type": "folder",
+          "children": [
+            {
+              "title": "subs.ts",
+              "key": "apis/youtube/subs.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "transcript.ts",
+              "key": "apis/youtube/transcript.ts",
               "type": "file",
               "extension": ".ts",
               "isLeaf": true
@@ -3040,6 +3061,13 @@
                   "type": "file",
                   "extension": ".ts",
                   "isLeaf": true
+                },
+                {
+                  "title": "youtube.ts",
+                  "key": "screens/Apis/categories/youtube.ts",
+                  "type": "file",
+                  "extension": ".ts",
+                  "isLeaf": true
                 }
               ]
             },
@@ -3097,6 +3125,20 @@
               "key": "screens/Apis/ApiSearch.tsx",
               "type": "file",
               "extension": ".tsx",
+              "isLeaf": true
+            },
+            {
+              "title": "apiThrottle.test.ts",
+              "key": "screens/Apis/apiThrottle.test.ts",
+              "type": "file",
+              "extension": ".ts",
+              "isLeaf": true
+            },
+            {
+              "title": "apiThrottle.ts",
+              "key": "screens/Apis/apiThrottle.ts",
+              "type": "file",
+              "extension": ".ts",
               "isLeaf": true
             },
             {
@@ -6681,6 +6723,13 @@
         {
           "title": "fbLinkKind.test.ts",
           "key": "test/fbLinkKind.test.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "loadOnePage.test.ts",
+          "key": "test/loadOnePage.test.ts",
           "type": "file",
           "extension": ".ts",
           "isLeaf": true

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T04:50:09.398Z",
+  "updatedAt": "2026-12-06T16:29:10.397Z",
   "apis": [
     {
       "id": "get_post_feedback_id",
@@ -5811,6 +5811,153 @@
         "detail"
       ],
       "updated": "2025-05-19"
+    },
+    {
+      "id": "get_youtube_transcript",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get YouTube video transcript",
+        "vi": "Lấy phụ đề video YouTube"
+      },
+      "description": "Get the caption tracks and the full timed transcript lines of a YouTube video",
+      "params": [
+        {
+          "name": "input",
+          "type": "string",
+          "required": true,
+          "description": "YouTube video URL or ID"
+        },
+        {
+          "name": "lang",
+          "type": "string",
+          "required": false,
+          "description": "Preferred language code (vi, en, ...)",
+          "default": "en"
+        }
+      ],
+      "response": [
+        {
+          "name": "videoId",
+          "type": "string",
+          "description": "The video ID"
+        },
+        {
+          "name": "tracks",
+          "type": "array",
+          "description": "The caption tracks"
+        },
+        {
+          "name": "track",
+          "type": "object",
+          "description": "The selected track"
+        },
+        {
+          "name": "lines",
+          "type": "array",
+          "description": "The transcript lines {start, dur, text} (seconds)"
+        }
+      ],
+      "tags": [
+        "youtube",
+        "video",
+        "transcript",
+        "captions",
+        "subtitles"
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "get_youtube_caption_tracks",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get YouTube caption tracks",
+        "vi": "Lấy danh sách track phụ đề YouTube"
+      },
+      "description": "List the caption tracks (language, auto or manual) of a YouTube video",
+      "params": [
+        {
+          "name": "videoId",
+          "type": "string",
+          "required": true,
+          "description": "YouTube video ID (11 chars)"
+        }
+      ],
+      "response": [
+        {
+          "name": "tracks",
+          "type": "array",
+          "description": "The tracks {baseUrl, languageCode, name, isAuto}"
+        }
+      ],
+      "tags": [
+        "youtube",
+        "video",
+        "captions",
+        "subtitles"
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "get_youtube_transcript_lines",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get YouTube caption track lines",
+        "vi": "Lấy nội dung một track phụ đề YouTube"
+      },
+      "description": "Download the timed transcript lines from a caption track baseUrl",
+      "params": [
+        {
+          "name": "baseUrl",
+          "type": "string",
+          "required": true,
+          "description": "Track baseUrl (from get_youtube_caption_tracks)"
+        }
+      ],
+      "response": [
+        {
+          "name": "lines",
+          "type": "array",
+          "description": "The transcript lines {start, dur, text} (seconds)"
+        }
+      ],
+      "tags": [
+        "youtube",
+        "transcript",
+        "captions"
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "get_youtube_subscriptions",
+      "platforms": [
+        "general"
+      ],
+      "name": {
+        "en": "Get YouTube subscriptions",
+        "vi": "Lấy kênh YouTube đã đăng ký"
+      },
+      "description": "Get the channels subscribed by the YouTube account signed in on the browser",
+      "params": [],
+      "response": [
+        {
+          "name": "subs",
+          "type": "array",
+          "description": "The channels (channelId, username, name, subscriberCount, notificationState, ...)"
+        }
+      ],
+      "tags": [
+        "youtube",
+        "user",
+        "subscriptions",
+        "channels"
+      ],
+      "updated": "2026-12-06"
     },
     {
       "id": "get_bluesky_video_info",

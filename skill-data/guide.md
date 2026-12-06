@@ -82,6 +82,7 @@ Response fields are only listed by name in `apis.json` (e.g. `info: object`) —
 List APIs (`get_list_*`, `get_*_video`, …) return **one page**. The next-page value is in the response — a `cursor` / `nextCursor` field, or the `cursor` of the last item (find it in one real response — see "Response shapes" above). To get everything: call again passing that value as the `cursor` param until it is empty or no new items come back.
 
 - Add a **delay of 1–3 s between calls** and cap the total (e.g. stop after N items). Hammering Facebook can get the account rate-limited or checkpointed.
+- **Call sequentially (await each call), never fire many calls in parallel.** The user's web app spaces calls of the SAME API at least 200 ms apart by default (each API has its own counter; the user can change or turn it off in /apis → "Call spacing"). That is only a floor — still add the 1–3 s delay above, because the calls run on the user's own Facebook/Instagram account.
 - For large jobs, recommend the web app's **Bulk Downloader** (`/bulk-downloader`) — it already handles pagination, delays, retries, resume, and saves to a folder or Google Drive.
 
 ## 6. Chaining APIs — common pattern

@@ -1,4 +1,4 @@
-# Social AIO (FB AIO) API index — 170 APIs — generated 2026-12-06
+# Social AIO (FB AIO) API index — 174 APIs — generated 2026-12-06
 # Format: id — name | params (* required, =default, {allowed|values}) | returns
 # Full details (param descriptions, types): apis.json. Usage guide: guide.md
 
@@ -179,12 +179,16 @@ get_best_video_download — Find best quality video download (Find the highest q
 download_video_best_quality — Download best quality video (Find the best version and download it. Split video/audio is merged right in the browser (no re-encoding, low memory)) | params: url, video_info, file_name | returns: type, resolution, file_name, size | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 merge_video_audio — Merge video + audio (Merge a video-only link + an audio link into one file and download it (no re-encoding, no quality loss)) | params: video_url*, audio_url*, file_name="video" | returns: file_name, size, extension | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 
-## general (9)
+## general (13)
 get_bluesky_profile — Get Bluesky profile (Get Bluesky profile) | params: input* | returns: about
 get_bluesky_handle_history — Get Bluesky handle history (Get Bluesky handle history) | params: did* | returns: history
 get_bluesky_posts — Get Bluesky posts (Get Bluesky posts) | params: did*, cursor, filter | returns: posts
 get_bluesky_follows — Get Bluesky followers / follows (Get Bluesky followers / follows) | params: did*, type*, cursor | returns: result
 get_rednote_note_detail — Get Rednote note detail (Get Rednote note detail) | params: noteId*, xsecToken* | returns: note
+get_youtube_transcript — Get YouTube video transcript (Get the caption tracks and the full timed transcript lines of a YouTube video) | params: input*, lang="en" | returns: videoId, tracks, track, lines
+get_youtube_caption_tracks — Get YouTube caption tracks (List the caption tracks (language, auto or manual) of a YouTube video) | params: videoId* | returns: tracks
+get_youtube_transcript_lines — Get YouTube caption track lines (Download the timed transcript lines from a caption track baseUrl) | params: baseUrl* | returns: lines
+get_youtube_subscriptions — Get YouTube subscriptions (Get the channels subscribed by the YouTube account signed in on the browser) | params: (none) | returns: subs
 get_bluesky_video_info — Get Bluesky video info (Get Bluesky video info) | params: url* | returns: info
 get_reddit_video_info — Get Reddit video info (Get Reddit video info) | params: url* | returns: info
 get_x_video_info — Get X (Twitter) video info (Get X (Twitter) video info) | params: url* | returns: info
