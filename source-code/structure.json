@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T16:29:07.626Z",
+  "generatedAt": "2026-12-07T16:49:26.620Z",
   "rootPath": "src",
   "structure": [
     {
@@ -4007,6 +4007,20 @@
               "key": "screens/Facebook/Friends",
               "type": "folder",
               "children": [
+                {
+                  "title": "AddFriendsFromList.test.ts",
+                  "key": "screens/Facebook/Friends/AddFriendsFromList.test.ts",
+                  "type": "file",
+                  "extension": ".ts",
+                  "isLeaf": true
+                },
+                {
+                  "title": "AddFriendsFromList.tsx",
+                  "key": "screens/Facebook/Friends/AddFriendsFromList.tsx",
+                  "type": "file",
+                  "extension": ".tsx",
+                  "isLeaf": true
+                },
                 {
                   "title": "AllFriends.tsx",
                   "key": "screens/Facebook/Friends/AllFriends.tsx",
