@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T16:29:10.397Z",
+  "updatedAt": "2026-12-15T17:00:32.257Z",
   "apis": [
     {
       "id": "get_post_feedback_id",
@@ -3414,6 +3414,44 @@
         "locked"
       ],
       "updated": "2026-03-08"
+    },
+    {
+      "id": "get_user_profile_locked",
+      "platforms": [
+        "facebook"
+      ],
+      "name": {
+        "en": "Check if a user locked their profile",
+        "vi": "Kiểm tra người khác có khoá trang cá nhân không"
+      },
+      "description": "Takes a user link / UID, returns true (locked), false (not locked) or null (Facebook gave no info, usually not locked)",
+      "params": [
+        {
+          "name": "url",
+          "type": "string",
+          "required": true,
+          "description": "The URL / UID of the Facebook User"
+        }
+      ],
+      "response": [
+        {
+          "name": "uid",
+          "type": "string",
+          "description": "UID of the checked user"
+        },
+        {
+          "name": "locked",
+          "type": "boolean",
+          "description": "true = locked, false = not locked, null = unknown"
+        }
+      ],
+      "tags": [
+        "facebook",
+        "user",
+        "profile",
+        "locked"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "id": "update_locked_profile_status",

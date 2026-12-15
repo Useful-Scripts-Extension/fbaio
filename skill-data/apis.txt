@@ -1,8 +1,8 @@
-# Social AIO (FB AIO) API index — 174 APIs — generated 2026-12-06
+# Social AIO (FB AIO) API index — 175 APIs — generated 2026-12-15
 # Format: id — name | params (* required, =default, {allowed|values}) | returns
 # Full details (param descriptions, types): apis.json. Usage guide: guide.md
 
-## facebook (135)
+## facebook (136)
 get_post_feedback_id — Get Facebook post feedback ID (Get Facebook post feedback ID) | params: postId* | returns: feedbackId
 get_comment_feedback_id — Get Facebook comment feedback ID (Get Facebook comment feedback ID) | params: postId*, commentId*, known | returns: feedbackId
 get_fb_page_transparency — Get Facebook page transparency info (Support both page and user) | params: url* | returns: info
@@ -98,6 +98,7 @@ get_my_managed_groups — Get My Managed Groups (Get groups you manage) | params
 leave_group — Leave Group (Leave a group) | params: group_url* | returns: success
 join_group — Join Group (Join a group) | params: group_url* | returns: success
 get_locked_profile_status — Locked Profile Status (Check if your profile is locked) | params: (none) | returns: status
+get_user_profile_locked — Check if a user locked their profile (Takes a user link / UID, returns true (locked), false (not locked) or null (Facebook gave no info, usually not locked)) | params: url* | returns: uid, locked
 update_locked_profile_status — Update Locked Profile Status (Enable or disable locked profile feature) | params: enable | returns: status
 get_all_chat — Get all fb chat (Get all Messenger chat threads) | params: (none) | returns: threads
 get_messages_after_msg_id — Get Messages Around Message ID (Get messages before or after a specific message) | params: thread_id*, msg_id*, direction, limit | returns: messages

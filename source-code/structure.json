@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T01:19:43.736Z",
+  "generatedAt": "2026-12-15T17:00:29.309Z",
   "rootPath": "src",
   "structure": [
     {
@@ -2861,6 +2861,13 @@
           "key": "hooks/useLanguage.ts",
           "type": "file",
           "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "useLockedProfileFilter.tsx",
+          "key": "hooks/useLockedProfileFilter.tsx",
+          "type": "file",
+          "extension": ".tsx",
           "isLeaf": true
         },
         {
@@ -6275,6 +6282,13 @@
         {
           "title": "aiAssistant.ts",
           "key": "services/aiAssistant.ts",
+          "type": "file",
+          "extension": ".ts",
+          "isLeaf": true
+        },
+        {
+          "title": "lockedProfileScan.ts",
+          "key": "services/lockedProfileScan.ts",
           "type": "file",
           "extension": ".ts",
           "isLeaf": true
