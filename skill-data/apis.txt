@@ -1,8 +1,8 @@
-# Social AIO (FB AIO) API index — 175 APIs — generated 2026-12-15
+# Social AIO (FB AIO) API index — 180 APIs — generated 2026-12-18
 # Format: id — name | params (* required, =default, {allowed|values}) | returns
 # Full details (param descriptions, types): apis.json. Usage guide: guide.md
 
-## facebook (136)
+## facebook (138)
 get_post_feedback_id — Get Facebook post feedback ID (Get Facebook post feedback ID) | params: postId* | returns: feedbackId
 get_comment_feedback_id — Get Facebook comment feedback ID (Get Facebook comment feedback ID) | params: postId*, commentId*, known | returns: feedbackId
 get_fb_page_transparency — Get Facebook page transparency info (Support both page and user) | params: url* | returns: info
@@ -13,8 +13,8 @@ get_list_fb_search_pages — Get list Facebook pages (from search result) (Searc
 get_list_fb_posts — Get list Facebook posts (user/page) (Support User and Fanpage) | params: url*, privacy, beforeTime=null, omitPinnedPost, taggedInOnly, postedByOthers, cursor | returns: posts
 get_list_fb_group_posts — Get list Facebook posts (group) (Support Facebook Group) | params: url*, sorting, cursor | returns: posts
 fb_get_note — Get current Facebook note (Get current active Facebook note of the logged in account) | params: (none) | returns: note
-fb_set_note — Create Facebook note (Create new Facebook note with custom content, duration and privacy settings) | params: note*, duration=86400, privacy, custom_audience | returns: result
-fb_delete_note — Delete Facebook note (Delete current Facebook note (if any)) | params: (none) | returns: response
+fb_set_note — Create Facebook note (Create new Facebook note with custom content, duration and privacy settings) | params: note*, duration=86400, privacy, custom_audience | returns: result | ACTION (changes the account)
+fb_delete_note — Delete Facebook note (Delete current Facebook note (if any)) | params: (none) | returns: response | ACTION (changes the account)
 get_list_fb_hidden_albums — Get list hidden albums on Facebook (Support user/page. Know the total number of photos, creation date, and last update date.) | params: url* | returns: albums
 get_list_fb_album_media — Get list photos/videos of album Facebook (Support user / group / page. Video only returns thumbnail, use api get_fb_video_info to get video info from id) | params: album_id*, cursor | returns: medias
 get_list_fb_albums — Get list albums Facebook (Support user / group / page) | params: url*, cursor | returns: albums
@@ -28,27 +28,27 @@ get_fb_user_info — Get Facebook user info | params: url* | returns: info
 get_fb_uid — Get Facebook UID from URL (Support User/Page/Group) | params: url* | returns: uid
 get_fb_post_id — Get Facebook post ID from URL (Support all posts) | params: url* | returns: post_id
 get_fb_video_id — Get Facebook video ID from URL (Support Video/Story/Post) | params: url* | returns: video_id
-call_fb_graphql — Call Facebook GraphQL API (Only need to pass doc_id, and variables) | params: doc_id*, variables* | returns: data
+call_fb_graphql — Call Facebook GraphQL API (Only need to pass doc_id, and variables) | params: doc_id*, variables* | returns: data | ACTION (changes the account)
 get_fb_video_info — Get Facebook video info (Support Video/Post/Comment) | params: url* | returns: info
 get_list_fb_highlights — Get list Highlight story on Facebook (Return the basic info of the highlights) | params: url*, cursor | returns: info
 get_fb_highlight_info — Get list story in one highlight on Facebook | params: url* | returns: info
 get_list_fb_user_reels — Get list of Facebook user reels (Support getting user reels roll list) | params: url*, cursor | returns: reels
 get_list_fb_user_photos — Get list photos of Facebook user (Support getting user photos list) | params: url*, type, cursor | returns: photos
-add_fb_friend — Add friend on Facebook (Use the Facebook account logged in to send) | params: targetUid* | returns: result
-remove_fb_friend — Remove Facebook friend (Use the Facebook account logged in to remove) | params: targetUid* | returns: result
-poke_fb_friend — Poke Facebook friend (Use the Facebook account logged in to poke) | params: url* | returns: result
+add_fb_friend — Add friend on Facebook (Use the Facebook account logged in to send) | params: targetUid* | returns: result | ACTION (changes the account)
+remove_fb_friend — Remove Facebook friend (Use the Facebook account logged in to remove) | params: targetUid* | returns: result | ACTION (changes the account)
+poke_fb_friend — Poke Facebook friend (Use the Facebook account logged in to poke) | params: url* | returns: result | ACTION (changes the account)
 get_list_fb_all_friend — Get list all friends Facebook (Friends of the Facebook account logged in) | params: (none) | returns: friends
 get_list_fb_comment — Get list comments of Facebook post (Support comments level 1 (not included replies)) | params: url*, type, cursor | returns: comments
 get_fb_profile_tiles — Get profile pinned sections (Get pinned sections on profile) | params: url*, cursor | returns: sections
 get_fb_activities — Get activity log (Comments, likes, searches...) | params: category, cursor, year, month, person_id | returns: activities
 get_my_fb_blocked — Get blocked list (Get your blocked list) | params: type*, cursor | returns: blocked
 get_all_my_blocked_with_time — Get all blocked with time (Get blocked people with block time) | params: (none) | returns: blocked
-fb_set_block — Block / Unblock (Block or unblock entity on Facebook) | params: url*, type*, value* | returns: success
+fb_set_block — Block / Unblock (Block or unblock entity on Facebook) | params: url*, type*, value* | returns: success | ACTION (changes the account)
 get_check_ins — Get check-ins (Get checked-in places) | params: url*, cursor | returns: checkins
-create_comment — Create comment (Create comment on post) | params: post*, comment*, group | returns: url
-reply_to_comment — Reply to comment (Reply to a comment) | params: postID*, parentCommentID*, comment*, feedLocation, groupID, ranges | returns: url
-undo_react_to_comment — Undo react to comment (Remove reaction from a comment) | params: comment_id* | returns: result
-react_to_comment — React to comment (Add reaction to comment) | params: comment_id*, post_id, reaction* | returns: result
+create_comment — Create comment (Create comment on post) | params: post*, comment*, group | returns: url | ACTION (changes the account)
+reply_to_comment — Reply to comment (Reply to a comment) | params: postID*, parentCommentID*, comment*, feedLocation, groupID, ranges | returns: url | ACTION (changes the account)
+undo_react_to_comment — Undo react to comment (Remove reaction from a comment) | params: comment_id* | returns: result | ACTION (changes the account)
+react_to_comment — React to comment (Add reaction to comment) | params: comment_id*, post_id, reaction* | returns: result | ACTION (changes the account)
 get_comment_info — Get fb comment info (Get specific comment info fb) | params: comment_id* | returns: comment
 get_fb_dtsg — Get fb_dtsg (Get fb_dtsg for requests) | params: (none) | returns: fb_dtsg
 get_access_token — Get fb access token (Get EAAB/EAAG/... Token) | params: type* | returns: token
@@ -68,9 +68,9 @@ get_incoming_friend_requests_fast — Get Incoming Friend Requests (Fast) (Get r
 get_outgoing_friend_requests_fast — Get Outgoing Friend Requests (Fast) (Get sent friend requests) | params: cursor | returns: data
 get_incoming_friend_requests — Get Incoming Friend Requests (Get received friend requests) | params: cursor | returns: requests
 get_outgoing_friend_requests — Get Outgoing Friend Requests (Get sent friend requests) | params: cursor | returns: requests
-decline_friend_request — Decline Friend Request (Decline a friend request) | params: uid* | returns: success
-accept_friend_request — Accept Friend Request (Accept a friend request) | params: uid* | returns: success
-cancel_outgoing_friend_request — Cancel Outgoing Friend Request (Cancel a sent friend request) | params: uid* | returns: success
+decline_friend_request — Decline Friend Request (Decline a friend request) | params: uid* | returns: success | ACTION (changes the account)
+accept_friend_request — Accept Friend Request (Accept a friend request) | params: uid* | returns: success | ACTION (changes the account)
+cancel_outgoing_friend_request — Cancel Outgoing Friend Request (Cancel a sent friend request) | params: uid* | returns: success | ACTION (changes the account)
 get_profile_friends_section — Get Profile Friends Section (Get friends list by section (Birthdays, recently added...)) | params: url, cursor, section | returns: friends
 find_buddy — Find friend buddy (Find buddies from messenger sidebar) | params: max | returns: buddies
 get_online_friends — Get Online Friends (Get online friends list) | params: max | returns: friends
@@ -95,27 +95,27 @@ get_my_joined_groups_root — Get My Joined Groups Root (Get joined and pending 
 get_my_joined_groups — Get My Joined Groups (Get groups you have joined) | params: cursor, ordering | returns: groups
 get_my_groups — Get My Groups (Get admin and member groups (max 5000)) | params: (none) | returns: groups
 get_my_managed_groups — Get My Managed Groups (Get groups you manage) | params: cursor | returns: groups
-leave_group — Leave Group (Leave a group) | params: group_url* | returns: success
-join_group — Join Group (Join a group) | params: group_url* | returns: success
+leave_group — Leave Group (Leave a group) | params: group_url* | returns: success | ACTION (changes the account)
+join_group — Join Group (Join a group) | params: group_url* | returns: success | ACTION (changes the account)
 get_locked_profile_status — Locked Profile Status (Check if your profile is locked) | params: (none) | returns: status
 get_user_profile_locked — Check if a user locked their profile (Takes a user link / UID, returns true (locked), false (not locked) or null (Facebook gave no info, usually not locked)) | params: url* | returns: uid, locked
-update_locked_profile_status — Update Locked Profile Status (Enable or disable locked profile feature) | params: enable | returns: status
+update_locked_profile_status — Update Locked Profile Status (Enable or disable locked profile feature) | params: enable | returns: status | ACTION (changes the account)
 get_all_chat — Get all fb chat (Get all Messenger chat threads) | params: (none) | returns: threads
 get_messages_after_msg_id — Get Messages Around Message ID (Get messages before or after a specific message) | params: thread_id*, msg_id*, direction, limit | returns: messages
 get_messages_at_time_cursor — Get Messages At Time Cursor (Get messages before a specific time cursor) | params: thread_id*, time, limit | returns: messages
 check_can_message — Check Can Message (Check if you can send a message to this user) | params: url* | returns: canMessage
 get_my_liked_pages — Get My Liked Pages (Get list of Pages you have liked) | params: cursor | returns: pages
-unlike_page — Unlike Page (Unlike a Page) | params: url* | returns: success
-follow_page — Follow Page (Follow a Page (Default or See First)) | params: url*, followType* | returns: success
-un_follow_page — Unfollow Page (Unfollow feed from a Page) | params: url* | returns: targetId
+unlike_page — Unlike Page (Unlike a Page) | params: url* | returns: success | ACTION (changes the account)
+follow_page — Follow Page (Follow a Page (Default or See First)) | params: url*, followType* | returns: success | ACTION (changes the account)
+un_follow_page — Unfollow Page (Unfollow feed from a Page) | params: url* | returns: targetId | ACTION (changes the account)
 get_page_invites — Get Page Invites (Get list of pending Page invites) | params: (none) | returns: invites
-accept_page_invite — Accept Page Invite (Accept an invite to like a page) | params: invite_id* | returns: -
-decline_page_invite — Decline Page Invite (Decline an invite to like a page) | params: invite_id* | returns: id
+accept_page_invite — Accept Page Invite (Accept an invite to like a page) | params: invite_id* | returns: - | ACTION (changes the account)
+decline_page_invite — Decline Page Invite (Decline an invite to like a page) | params: invite_id* | returns: id | ACTION (changes the account)
 get_group_photos — Get Group Photos (Get photos posted in a Group) | params: url*, count, cursor | returns: photos
 get_largest_photo — Get Largest Photo (Get max resolution photo URL from photoId) | params: photo_id* | returns: photo
 get_basic_photo_info — Get Basic Photo Info (Get owner and original post info for a photo) | params: photo_id* | returns: info
-delete_post — Delete Post (Delete a post permanently) | params: storyId* | returns: success
-trash_post — Trash Post (Move a post to trash) | params: storyId* | returns: success
+delete_post — Delete Post (Delete a post permanently) | params: storyId* | returns: success | ACTION (changes the account)
+trash_post — Trash Post (Move a post to trash) | params: storyId* | returns: success | ACTION (changes the account)
 search_all_posts_on_fb — Search All Posts (Search all posts on Facebook by text) | params: url*, text*, cursor | returns: posts
 get_post_reaction_count — Get Post Reaction Count (Get count of each reaction type on a post) | params: postId* | returns: reactions
 get_reels_feed — Reels Feed (Get Reels from feed) | params: page_id, root_video_id, cursor | returns: reels
@@ -123,21 +123,23 @@ search_pages — Search Pages (Search for Facebook Pages) | params: keyword*, cu
 search_groups — Search Groups (Search for Facebook Groups) | params: keyword*, cursor | returns: results
 search_profiles — Search Profiles (Search for Facebook Users) | params: keyword*, cursor | returns: results
 search_place — Search Places (Search for places) | params: keyword* | returns: results
-set_avatar_shield — Set Avatar Shield (Enable or disable avatar shield) | params: value | returns: success
+set_avatar_shield — Set Avatar Shield (Enable or disable avatar shield) | params: value | returns: success | ACTION (changes the account)
 get_recent_stories — Get Recent Stories (Get recent stories on timeline) | params: cursor | returns: stories
 get_archived_stories — Get Archived Stories (Get story archives lists) | params: cursor | returns: stories
 get_story_viewers — Get Story Viewers (Get users who viewed a story) | params: storyId*, cursor | returns: viewers
 get_story_from_bucket_id — Get Story From Bucket ID (Get a story based on bucket ID) | params: bucketID* | returns: story
 get_first_story_bucket_id_to_show — Get First Story Bucket ID (Get first story bucket to show of a user) | params: url* | returns: info
-react_story — React Story (React to a story) | params: storyId*, reaction* | returns: success
-delete_archived_story — Delete Archived Story (Delete an archived story) | params: storyId* | returns: success
+react_story — React Story (React to a story) | params: storyId*, reaction* | returns: success | ACTION (changes the account)
+delete_archived_story — Delete Archived Story (Delete an archived story) | params: storyId* | returns: success | ACTION (changes the account)
 get_tagged_video — Get Tagged Videos (Get list of videos a user is tagged in) | params: url*, cursor | returns: taggedVideo
 get_all_message_themes — Get All Message Themes (Get messenger theme choices) | params: (none) | returns: -
 get_post_format_presets — Post Format Presets (Get preset backgrounds for text status) | params: (none) | returns: presets
-create_post — Create Post (Post text to your own profile or to a group. To post to a Page: switch to that Page on Facebook first) | params: message*, target, privacy{SELF|FRIENDS|EVERYONE} | returns: url
+create_post — Create Post (Post text to your own profile or to a group. To post to a Page: switch to that Page on Facebook first) | params: message*, target, privacy{SELF|FRIENDS|EVERYONE} | returns: url | ACTION (changes the account)
 get_user_video — Get User Videos (Get videos uploaded by user) | params: url*, type, cursor | returns: result
 get_group_video — Get Group Videos (Get videos uploaded in a group) | params: url*, cursor | returns: result
 get_page_video — Get Page's Videos (Get page uploaded videos) | params: url*, cursor | returns: result
+osint_fb_uid_age — OSINT: estimate Facebook account creation year from UID (Estimates the year range a Facebook profile/page was created from its numeric UID, offline. ±1–2 years, a hint only. A very new account claiming a long history is a red flag.) | params: input* | returns: estimate
+osint_resolve_url — OSINT: resolve short / share link (Follows redirects of a short/share link (facebook.com/share/…, fb.me, maps.app.goo.gl, vt.tiktok.com, bit.ly…) to get the final URL (e.g. the Facebook page username/UID, the Google Maps place query). Needs the extension.) | params: url* | returns: final_url
 fb.e2ee.mergeMessages — Merge E2EE messages | params: messages*, incoming* | returns: merged
 
 ## instagram (9)
@@ -180,7 +182,7 @@ get_best_video_download — Find best quality video download (Find the highest q
 download_video_best_quality — Download best quality video (Find the best version and download it. Split video/audio is merged right in the browser (no re-encoding, low memory)) | params: url, video_info, file_name | returns: type, resolution, file_name, size | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 merge_video_audio — Merge video + audio (Merge a video-only link + an audio link into one file and download it (no re-encoding, no quality loss)) | params: video_url*, audio_url*, file_name="video" | returns: file_name, size, extension | platforms: facebook,instagram,threads,tiktok,douyin,ggdrive,bilibili
 
-## general (13)
+## general (16)
 get_bluesky_profile — Get Bluesky profile (Get Bluesky profile) | params: input* | returns: about
 get_bluesky_handle_history — Get Bluesky handle history (Get Bluesky handle history) | params: did* | returns: history
 get_bluesky_posts — Get Bluesky posts (Get Bluesky posts) | params: did*, cursor, filter | returns: posts
@@ -193,4 +195,7 @@ get_youtube_subscriptions — Get YouTube subscriptions (Get the channels subscr
 get_bluesky_video_info — Get Bluesky video info (Get Bluesky video info) | params: url* | returns: info
 get_reddit_video_info — Get Reddit video info (Get Reddit video info) | params: url* | returns: info
 get_x_video_info — Get X (Twitter) video info (Get X (Twitter) video info) | params: url* | returns: info
+osint_lookup_links — OSINT: lookup + scam-check links (Detects the clue type (phone, bank account, email, domain, username, Facebook link, VN tax code, full name, IP…) and returns lookup links: VN scam databases (tinnhiemmang.vn, checkscam.vn, chongluadao.vn) for phone/bank account/website, Google dorks, reverse image search… No network call, links only — open them with your browsing tool.) | params: input* | returns: clue, groups
+osint_domain_info — OSINT: domain info (RDAP whois + DNS) (Registration date, registrar, registrant (if public) via RDAP + DNS records. A domain registered only weeks ago is a red flag. Some TLDs (e.g. .vn) have no public RDAP.) | params: input* | returns: rdap, dns
+osint_vn_tax_code — OSINT: Vietnam business tax code lookup (Company name, address and status for a Vietnamese tax code (via VietQR). Rate-limited by VietQR.) | params: input* | returns: fields
 get_ext_version — Get extension version (Version of Social AIO) | params: (none) | returns: version

@@ -30,10 +30,19 @@ Never invent an API id, param name or route. If it is not in these files, it doe
 
 1. **User just wants a result (most users):** find the feature in `features.txt` / `menus.txt`, then give short numbered steps: open `https://fbaio.org/#/<route>` → what to paste/choose → which button. Prefer this over code for non-technical users.
 2. **User wants automation without coding:** `/n8n` → tab **"Mẫu dùng ngay / Recipes"** has ready-made automations — **collect:** export post comments, phone leads merged from many posts (one row per person), giveaway winner picker (min tagged friends, keyword, one entry/person, exclude list), filter group posts by keyword, engagement report, search group members, export members of a group I admin, export friends, bulk download best-quality videos of a page/profile/group, export + download a TikTok channel, export an Instagram account's posts; **engage:** auto-accept friend requests, auto-comment new group posts, auto-reply to comments with keywords on my post (never twice); **monitor:** alert on new posts, find leads across many groups, competitor spy (top posts of many pages), upcoming friend birthdays; **clean-up (dry run by default):** cancel old sent friend requests, bulk leave unused groups (never admin groups), bulk unfriend by rules/list — fill a form, Run, export Excel, optionally repeat on a timer while the tab is open. Nothing fits → write a workflow for them (section 9) and tell them to paste it via **"Nhờ AI viết workflow"**.
-3. **User wants to integrate with their own code / external n8n / Make / Zapier / Google Sheets:** use the HTTP relay (section 3).
-4. **User only needs one quick call to test:** `/apis` → pick the API → fill params → "Try". Results can be copied as JSON; `/json-to-excel` turns JSON into Excel.
+3. **User wants an AI assistant to do it for them (Claude, ChatGPT, Cursor…):** connect MCP (section 3a) — the AI then searches and calls the APIs itself.
+4. **User wants to integrate with their own code / external n8n / Make / Zapier / Google Sheets:** use the HTTP relay (section 3).
+5. **User only needs one quick call to test:** `/apis` → pick the API → fill params → "Try". Results can be copied as JSON; `/json-to-excel` turns JSON into Excel.
 
 Ask one short clarifying question only if the goal is ambiguous (which platform? own account or someone else's? how many items?). Otherwise act.
+
+## 3a. MCP — connect Claude / ChatGPT / Cursor directly (recommended for AI use)
+
+1. User opens `https://fbaio.org/#/apis`, clicks **Connect / Kết nối** and copies the **MCP URL** from the "Use with AI (MCP)" card: `https://api.fbaio.org/mcp/<CLIENT_ID>`.
+2. Add it as a custom connector / remote MCP server (Streamable HTTP, no auth): Claude → Settings → Connectors → Add custom connector; ChatGPT → developer mode connectors; Claude Code → `claude mcp add --transport http social-aio <URL>`; Cursor / VS Code → `mcp.json` `{ "mcpServers": { "social-aio": { "url": "<URL>" } } }`.
+3. Keep the `/apis` tab open — calls run there, on the user's logged-in account.
+
+Tools: `search_apis` (find by keywords, shows params + `readOnly`) → `get_api` (exact params / allowed values) → `call_read_api` (read-only APIs only) or `call_action_api` (posts, comments, reactions, friends, groups, deletes… — client asks the user each time). The server queues calls one by one, ≥1 s apart. The MCP URL controls the account: never share it.
 
 ## 3. Calling APIs over HTTP (relay)
 
@@ -95,6 +104,16 @@ List APIs (`get_list_*`, `get_*_video`, …) return **one page**. The next-page 
 - **Export data to Excel:** run the list API → paste JSON into `/json-to-excel`.
 
 When writing code: one function per API call, check `error`, add delay + max-items limit, log progress, and never hardcode the user's Client ID in shared code.
+
+### Playbook: is this page / shop / hotel a scam?
+
+Usual scam = impersonating a REAL business (fake page, fake Zalo, own bank account), not a fake business. Cross-check, then report what matches and what does not:
+1. `osint_resolve_url` on every short/share link (`facebook.com/share/…`, `maps.app.goo.gl/…`) → real page username / UID, Maps place name + address.
+2. `get_fb_page_transparency` + `get_fb_page_about_info` → creation date, name changes, ads, phone, address, website. `osint_fb_uid_age` on the page/profile UID → a brand-new page claiming years of history is a red flag.
+3. Website: `osint_domain_info` (registration date) and compare its phone / address with the page.
+4. Phone numbers and bank account numbers → `osint_lookup_links` (VN scam databases: tinnhiemmang.vn, checkscam.vn, chongluadao.vn) — open the links if you can browse. Company tax code → `osint_vn_tax_code`.
+5. Third-party presence (if you can browse): Google Maps reviews, Booking / Agoda / Trip.com / Expedia listings, news.
+6. Verdict: list matches (same phone on page + website + Maps…), mismatches, and the one check the user must still do (e.g. call the number listed on 3 sources and quote the booking code; pay only a deposit; check the recipient name shown by the banking app when scanning the QR).
 
 ## 7. Troubleshooting (check in this order)
 
